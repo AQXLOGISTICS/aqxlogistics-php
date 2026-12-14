@@ -1,0 +1,41 @@
+{
+  "name": "aqxlogistics/aqxlogistics",
+  "description": "Official zero-dependency PHP 8.1+ SDK for AQX Logistics (LAX 90301 -> 22 international air-cargo corridors, $0/box multi-store consolidation, live v1 JSON quotes & Streamable-HTTP MCP client).",
+  "type": "library",
+  "keywords": [
+    "aqx-logistics",
+    "shipping-rates",
+    "package-forwarding",
+    "air-freight",
+    "consolidation",
+    "customs-duty",
+    "mcp",
+    "woocommerce",
+    "laravel"
+  ],
+  "homepage": "https://aqxlogistics.com/developers",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "AQX Logistics Engineering (Herbiflix LLC)",
+      "email": "tech@aqxlogistics.com",
+      "homepage": "https://aqxlogistics.com"
+    }
+  ],
+  "support": {
+    "docs": "https://aqxlogistics.com/developers",
+    "issues": "https://github.com/AQXLOGISTICS/aqxlogistics-php/issues",
+    "source": "https://github.com/AQXLOGISTICS/aqxlogistics-php"
+  },
+  "require": {
+    "php": ">=8.1",
+    "ext-curl": "*",
+    "ext-json": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "AqxLogistics\\": "src/"
+    }
+  },
+  "minimum-stability": "stable"
+}
