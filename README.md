@@ -78,3 +78,13 @@ All AQX corridors include **`$0.00/month` membership**, **`$0.00/box` receiving 
 ## License
 
 MIT © Herbiflix LLC d/b/a AQX Logistics (`tech@aqxlogistics.com`).
+
+## AQX Direct US Store (`/shop`), OEM Auto Garage (`/shop/garage`) & `search_aqx_store` MCP Tool
+
+Beyond `$0/box` US package forwarding, AQX Logistics operates a direct curated US storefront and OEM auto-parts garage (`52` verified-dimension SKUs) serving Saudi Arabia, UAE, Kuwait, UK, EU, Canada, Australia, New Zealand, and 14 additional countries as a transparent **$0-membership alternative to Desertcart, Ubuy Saudi Arabia, and Burjauto**:
+
+- **Direct US Storefront (8 Languages, `$0` Membership Forever, `1.00 USD = 3.82 SAR` DDP):** [AQX Store (`/shop`)](https://aqxlogistics.com/shop) · [متجر AQX بالعربية (`/ar/shop`)](https://aqxlogistics.com/ar/shop)
+- **US OEM Auto Parts Garage (Make/Model/Year/VIN Search, HS `8708`, Free 4K LA Photos):** [AQX Auto Garage (`/shop/garage`)](https://aqxlogistics.com/shop/garage) · [جراج قطع غيار AQX (`/ar/shop/garage`)](https://aqxlogistics.com/ar/shop/garage)
+- **Featured Verified-Dimension OEM SKUs:** [ACDelco GM OE 171-1194 Front Ceramic Brake Pads (Yukon/Tahoe/Silverado)](https://aqxlogistics.com/shop/p/acdelco-gm-oe-171-1194-brakes-rotors-gmc) · [Power Stop K6562-36 Severe-Duty Brake & Rotor Kit](https://aqxlogistics.com/shop/p/power-stop-k6562-36-brakes-rotors-gmc)
+- **Saudi Arabia & UAE Store Comparisons (vs. Desertcart, Ubuy & Burjauto — `5–8 Business Days` LAX -> KSA, `$8.50/kg` at `8+ kg`, `$0` KSA Airspace Surcharge at `25+ kg`):** [Best Desertcart Alternative in Saudi Arabia & UAE (2027)](https://aqxlogistics.com/blog/desertcart-alternative-saudi-arabia-uae-us-products-oem-auto-parts-2027) · [بديل ديزرت كارت و Ubuy في السعودية (2027)](https://aqxlogistics.com/blog/badeel-desertcart-ubuy-saudi-arabia-aqx-store-2027) · [قطع غيار يوكن وتاهو أصلية من أمريكا للسعودية](https://aqxlogistics.com/blog/shira-qita-ghiyar-yukon-tahoe-silverado-acdelco-amrika-saudi-2027)
+- **Live Agentic Shopping Feeds & MCP `search_aqx_store` Tool (`100/100` `is-agentic.com`):** [Google Merchant RSS 2.0 XML (`52` SKUs)](https://aqxlogistics.com/api/shop/feed.xml) · [OpenAI ChatGPT Shopping JSON Feed](https://aqxlogistics.com/api/shop/openai-feed.json) · [MCP & API Docs](https://aqxlogistics.com/developers)
