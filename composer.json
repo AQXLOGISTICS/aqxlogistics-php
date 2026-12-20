@@ -1,6 +1,6 @@
 {
   "name": "aqxlogistics/aqxlogistics",
-  "description": "Official zero-dependency PHP 8.1+ SDK for AQX Logistics (LAX 90301 -> 22 international air-cargo corridors, $0/box multi-store consolidation, live v1 JSON quotes & Streamable-HTTP MCP client).",
+  "description": "Official zero-dependency PHP 8.1+ SDK for AQX Logistics (LAX 90301 -> 22 international air-cargo corridors, $0/box multi-store consolidation, 1-click AQX Store /shop & Auto Garage /shop/garage search_aqx_store MCP client & live v1 JSON quotes).",
   "type": "library",
   "keywords": [
     "aqx-logistics",
@@ -11,7 +11,10 @@
     "customs-duty",
     "mcp",
     "woocommerce",
-    "laravel"
+    "laravel",
+    "aqx-store",
+    "desertcart-alternative",
+    "myus-alternative"
   ],
   "homepage": "https://aqxlogistics.com/developers",
   "license": "MIT",
