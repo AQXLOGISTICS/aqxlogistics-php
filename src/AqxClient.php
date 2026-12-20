@@ -78,8 +78,8 @@ final class AqxClient
     }
 
     /**
-     * Invoke an AQX Streamable-HTTP MCP tool (JSON-RPC 2.0, protocolVersion 2025-03-26).
-     * Supported tools: calculate_shipping_rate, list_corridor_rates, check_us_store_forwarding, track_shipment.
+     * Invoke an AQX Streamable-HTTP MCP tool (JSON-RPC 2.0, protocolVersion 2025-06-18).
+     * Supported tools: calculate_shipping_rate, list_corridor_rates, check_us_store_forwarding, track_shipment, search_aqx_store.
      *
      * @param string               $toolName
      * @param array<string, mixed> $arguments
@@ -101,6 +101,26 @@ final class AqxClient
     }
 
     /**
+     * Search curated US retail products on AQX Store (/shop) and OEM auto parts
+     * on AQX Auto Garage (/shop/garage) via MCP Tool #5 (search_aqx_store).
+     *
+     * @param string $query   Keyword, brand, or OEM part number (e.g. 'ACDelco', 'Stanley', 'CeraVe')
+     * @param string $segment 'ALL', 'US_RETAIL', or 'OEM_PARTS'
+     * @param int    $limit   Max items to return (1..52)
+     * @return array<string, mixed>
+     */
+    public function searchStore(string $query = '', string $segment = 'ALL', int $limit = 12): array
+    {
+        $seg = strtoupper(trim($segment)) ?: 'ALL';
+        $lim = max(1, min(52, $limit));
+        return $this->callMcpTool('search_aqx_store', [
+            'query' => trim($query),
+            'segment' => $seg,
+            'limit' => $lim,
+        ]);
+    }
+
+    /**
      * @param string                    $method
      * @param string                    $path
      * @param array<string, mixed>|null $jsonBody
@@ -115,7 +135,7 @@ final class AqxClient
 
         $headers = [
             'Accept: application/json',
-            'User-Agent: aqxlogistics-php/1.0.0 (+https://aqxlogistics.com/developers)',
+            'User-Agent: aqxlogistics-php/1.0.3 (+https://aqxlogistics.com/developers)',
         ];
 
         curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
