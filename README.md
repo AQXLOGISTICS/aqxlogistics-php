@@ -109,3 +109,9 @@ Unlike forwarding-only US mailbox lockers—and without **Desertcart PRO** annua
 ## License
 
 MIT © Herbiflix LLC d/b/a AQX Logistics (`tech@aqxlogistics.com`).
+
+
+## Official 2026–2027 Tariff & Desertcart/MyUS Comparison Schedules
+- **Official Binding Fee Schedule (`/pricing`):** https://aqxlogistics.com/pricing
+- **AQX Store vs Desertcart, Ubuy & MyUS (`/compare/desertcart-alternative`):** https://aqxlogistics.com/compare/desertcart-alternative
+- **Verified Trustpilot Profile (`4.3/5`):** https://www.trustpilot.com/review/aqxlogistics.com
